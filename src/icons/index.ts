@@ -88,6 +88,8 @@ import ChatIcon from "./chatIcon/chatIcon.svg";
 import ChatUnreadIcon from "./chatUnreadIcon/chatUnreadIcon.svg";
 import ChatUnavailableIcon from "./chatUnavailableIcon/chatUnavailableIcon.svg";
 import MenuIcon2 from "./menuIcon2/menuIcon2.svg";
+import FavouriteFilledIcon2 from "./favouriteFilledIcon2/favouriteFilledIcon2.svg";
+import BasketIcon2 from "./basketIcon2/basketIcon2.svg";
 
 export {
   ArrowIcon,
@@ -180,4 +182,6 @@ export {
   ChatUnreadIcon,
   ChatUnavailableIcon,
   MenuIcon2,
+  FavouriteFilledIcon2,
+  BasketIcon2,
 };
